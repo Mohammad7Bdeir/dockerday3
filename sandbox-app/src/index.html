@@ -1,0 +1,25 @@
+<!doctype html>
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'self' ; script-src 'self' ; object-src 'none'">
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>sandbox app</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+
+    <h1>Sandbox Controller</h1>
+    <div id="controls">
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <button id="reset">Reset</button>
+    </div>
+
+    <h2>Logs</h2>
+    <pre id="logs"></pre>
+
+    <script src="renderer.js"></script>
+
+  </body>
+</html>
